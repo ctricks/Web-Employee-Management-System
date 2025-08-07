@@ -1,0 +1,25 @@
+<?php if($message = Session::get('success')): ?>
+<div class="alert alert-success alert-dismissible fade show" role="alert">
+    <strong><?php echo e($message); ?></strong>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+  <?php endif; ?>
+
+<?php if($message = Session::get('error')): ?>
+<div class="alert alert-danger alert-dismissible fade show" role="alert">
+    <strong><?php echo e($message); ?></strong>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+<?php endif; ?>
+<?php if($message = Session::get('warning')): ?>
+<div class="alert alert-warning alert-dismissible fade show" role="alert">
+    <strong><?php echo e($message); ?></strong>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+<?php endif; ?>
+<?php if($message = Session::get('info')): ?>
+<div class="alert alert-info alert-dismissible fade show" role="alert">
+    <strong><?php echo e($message); ?></strong>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+<?php endif; ?><?php /**PATH H:\backUp Payroll\LARSPS\employee-management-system\resources\views/partials/flash.blade.php ENDPATH**/ ?>
